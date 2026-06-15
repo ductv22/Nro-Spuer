@@ -1,0 +1,346 @@
+﻿[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1677)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:624)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:155)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (425), clan next id: 545
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (467)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (32)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (18)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (253)
+[0m[0;32m[0;31mSuccessfully loaded shop (37)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (96)
+[0m[0;32m[0;35mSuccessfully loaded badges template (16)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (4)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (2)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (2)
+[0m[0;35mTotal database loading time: 913 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1677)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:624)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:155)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (425), clan next id: 545
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (467)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (32)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (18)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (253)
+[0m[0;32m[0;31mSuccessfully loaded shop (37)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (96)
+[0m[0;32m[0;35mSuccessfully loaded badges template (16)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (4)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (2)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (2)
+[0m[0;35mTotal database loading time: 900 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1690)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:627)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:158)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (425), clan next id: 545
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (467)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (32)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (18)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (255)
+[0m[0;32m[0;31mSuccessfully loaded shop (38)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (96)
+[0m[0;32m[0;35mSuccessfully loaded badges template (16)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (7)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (69)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (69)
+[0m[0;35mTotal database loading time: 1291 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;33m[1:6] - Player Login: helloca: 24 ms
+[0mjava.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:399)
+	at java.base/sun.nio.ch.SocketChannelImpl.blockingRead(SocketChannelImpl.java:1420)
+	at java.base/sun.nio.ch.SocketInputStream.implRead(SocketInputStream.java:70)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:78)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:61)
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:300)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35mhelloca: Data update successfully....[0m
+[0;32m[0;35m1h18m: Player helloca save successfully! 21ms
+[0m[0;33m[1:20] - Player Login: helloca: 15 ms
+[0mjava.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35mhelloca: Data update successfully....[0m
+[0;32m[0;35m1h48m: Player helloca save successfully! 17ms
+[0m[0;33m[1:49] - Player Login: helloca: 18 ms
+[0mjava.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35mhelloca: Data update successfully....[0m
+[0;32m[0;35m2h6m: Player helloca save successfully! 17ms
+[0m[0;33m[6:13] - Player Login: testgd: 17 ms
+[0mjava.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:399)
+	at java.base/sun.nio.ch.SocketChannelImpl.blockingRead(SocketChannelImpl.java:1420)
+	at java.base/sun.nio.ch.SocketInputStream.implRead(SocketInputStream.java:70)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:78)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:61)
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:300)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35mtestgd: Data update successfully....[0m
+[0;32m[0;35m6h17m: Player testgd save successfully! 15ms
+[0m[0;33m[15:18] - Player Login: admin: 20 ms
+[0mjava.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:399)
+	at java.base/sun.nio.ch.SocketChannelImpl.blockingRead(SocketChannelImpl.java:1420)
+	at java.base/sun.nio.ch.SocketInputStream.implRead(SocketInputStream.java:70)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:78)
+	at java.base/sun.nio.ch.SocketInputStream.read(SocketInputStream.java:61)
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:300)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35madmin: Data update successfully....[0m
+[0;32m[0;35m16h38m: Player admin save successfully! 22ms
+[0m[0;33m[17:13] - Player Login: helloca: 16 ms
+[0mjava.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at nro.models.network.MessageSendCollect.readMessage(MessageSendCollect.java:18)
+	at nro.models.network.Collector.run(Collector.java:36)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0;32m[0;35mhelloca: Data update successfully....[0m
+[0;32m[0;35m17h14m: Player helloca save successfully! 15ms
+[0m[0;33mBắt đầu đếm ngược 1s bảo trì
+[0m[0;33mHệ thống sẽ bảo trì sau 1 giây nữa. Hãy thoát game để tránh mất dữ liệu.[0m[0;33mBẢO TRÌ BẮT ĐẦU
+[0m[0;32mĐã relaunch server: NgocRongOnline.jar (delay=0s) | workDir=C:\Users\admin\Downloads\Source Teamobi NGON super | log=C:\Users\admin\Downloads\Source Teamobi NGON super\relaunch.log[0mTop updater stopped.
+[0;33mBEGIN KICK OUT SESSION 0
+[0m[0;32mSUCCESSFUL
+[0m[0;31mSERVER CLOSE[0m[0;32mSUCCESSFULLY MAINTENANCE![0m[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1690)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:627)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:158)
+[0m--------------------------------------------------------
+[0;35mDatabase loading error
+[0m[0;33mError in class: [0m[0;31mnro.models.server.Manager[0m[0;33m - in method: [0m[0;31mloadDatabase
+[0m[0;33mError details:
+[0m[0;31mjava.lang.NullPointerException: Cannot invoke "org.json.simple.JSONArray.size()" because "dataArray" is null
+[0m[0;31m	at nro.models.server.Manager.loadDatabase(Manager.java:668)
+[0m[0;31m	at nro.models.server.Manager.<init>(Manager.java:221)
+[0m[0;31m	at nro.models.server.Manager.gI(Manager.java:134)
+[0m[0;31m	at nro.models.server.ServerManager.init(ServerManager.java:82)
+[0m[0;31m	at nro.models.server.ServerManager.gI(ServerManager.java:93)
+[0m[0;31m	at nro.models.server.ServerManager.lambda$main$0(ServerManager.java:143)
+[0m[0;31m	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0m--------------------------------------------------------
+[0;35mTotal database loading time: 723 (ms)
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mlambda$main$0
+[0m[0;33mError details:
+[0m[0;31mjava.lang.NullPointerException: Cannot read the array length because "<local2>" is null
+[0m[0;31m	at nro.models.server.Manager.initMap(Manager.java:229)
+[0m[0;31m	at nro.models.server.Manager.<init>(Manager.java:224)
+[0m[0;31m	at nro.models.server.Manager.gI(Manager.java:134)
+[0m[0;31m	at nro.models.server.ServerManager.init(ServerManager.java:82)
+[0m[0;31m	at nro.models.server.ServerManager.gI(ServerManager.java:93)
+[0m[0;31m	at nro.models.server.ServerManager.lambda$main$0(ServerManager.java:143)
+[0m[0;31m	at java.base/java.lang.Thread.run(Thread.java:1474)
+[0m--------------------------------------------------------
+[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1690)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:627)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:158)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (432), clan next id: 552
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (471)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (32)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (19)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (255)
+[0m[0;32m[0;31mSuccessfully loaded shop (42)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (115)
+[0m[0;32m[0;35mSuccessfully loaded badges template (20)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (5)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (29)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (29)
+[0m[0;35mTotal database loading time: 1235 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;33m[23:53] - Player Login: ahihihi: 29 ms
+[0m[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1690)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:627)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:158)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (433), clan next id: 553
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (471)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (32)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (19)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (255)
+[0m[0;32m[0;31mSuccessfully loaded shop (42)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (115)
+[0m[0;32m[0;35mSuccessfully loaded badges template (20)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (5)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (29)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (29)
+[0m[0;35mTotal database loading time: 1215 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;33m[23:59] - Player Login: sdccc: 26 ms
+[0m[0;33m[23:59] - Player Login: huynh: 19 ms
+[0m[0;33m[23:59] - Player Login: haphuong: 11 ms
+[0m[0;31mSuccessfully loaded file properties!
+[0m[0;33mError in class: [0m[0;31mnro.models.server.ServerManager[0m[0;33m - in method: [0m[0;31mmain
+[0m[0;33mError details:
+[0m[0;31mjava.util.NoSuchElementException: No line found
+[0m[0;31m	at java.base/java.util.Scanner.nextLine(Scanner.java:1651)
+[0m[0;31m	at nro.models.server.ServerManager.activeCommandLine(ServerManager.java:627)
+[0m[0;31m	at nro.models.server.ServerManager.main(ServerManager.java:158)
+[0m--------------------------------------------------------
+[0;32m[0;35mSuccessfully loaded part (2099)
+[0m[0;32m[0;31mSuccessfully loaded bg item template (597)
+[0m[0;32m[0;35mSuccessfully loaded arr head 2 frames (52)
+[0m[0;32m[0;31mSuccessfully loaded clan (5), clan next id: 5
+[0m[0;32m[0;35mSuccessfully loaded skill (3)
+[0m[0;32m[0;31mSuccessfully loaded head avatar (471)
+[0m[0;32m[0;35mSuccessfully loaded flag bag (156)
+[0m[0;32m[0;31mSuccessfully loaded intrinsic (416)
+[0m[0;32m[0;35mSuccessfully loaded task (34)
+[0m[0;32m[0;31mSuccessfully loaded side task (59)
+[0m[0;32m[0;35mSuccessfully loaded task badges (19)
+[0m[0;32m[0;31mSuccessfully loaded clan task (59)
+[0m[0;32m[0;35mSuccessfully loaded achievement (20)
+[0m[0;32m[0;31mSuccessfully loaded map item template (2000 items)
+[0m[0;32m[0;35mSuccessfully loaded map item option template (255)
+[0m[0;32m[0;31mSuccessfully loaded shop (42)
+[0m[0;32m[0;35mSuccessfully loaded notify (0)
+[0m[0;32m[0;31mSuccessfully loaded images by name (146)
+[0m[0;32m[0;35mSuccessfully loaded mount (46)
+[0m[0;32m[0;31mSuccessfully loaded Consign Item (2)
+[0m[0;32m[0;35mSuccessfully loaded mob template (119)
+[0m[0;32m[0;31mSuccessfully loaded npc template (115)
+[0m[0;32m[0;35mSuccessfully loaded badges template (20)
+[0m[0;32m[0;31mSuccessfully loaded map template (166)
+[0m[0;32m[0;35mSuccessfully loaded radar template (21)
+[0m[0;32m[0;31mSuccessfully loaded giftcode (2)
+[0m[0;32m[0;35mSuccessfully Top Su Kien (31)
+[0m[0;32m[0;31mSuccessfully top Thach Dau Whis (31)
+[0m[0;35mTotal database loading time: 932 (ms)
+[0m[0;32m[0;31mUpdate maps thread started success!
+[0m[0;32mServer initialized and listening on port 14445
+[0m[0;32mServer socket started on port 14445[0m[0;33m[5:55] - Player Login: admin: 22 ms
+[0m
