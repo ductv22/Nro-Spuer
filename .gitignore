@@ -1,0 +1,26 @@
+﻿build/
+dist/
+log/
+*.log
+
+nbproject/private/
+*.class
+*.jar
+*.war
+target/
+
+.idea/
+.vscode/
+*.user
+*.tmp
+
+.env
+*.env
+secret*
+secrets/
+*.key
+*.pem
+
+# Tam thoi chan database vi repo dang Public
+*.sql
+sql/
